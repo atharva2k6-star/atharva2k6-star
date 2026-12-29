@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em># Hi there, I'm Atharva 👋
+<em>Hi there, I'm Atharva 👋
 
 I'm a Full-Stack Developer, Data Analytics enthusiast, and AI builder who loves turning complex problems into sleek, functional software. I bridge the gap between robust backend architectures, machine learning, and futuristic UI/UX design.
 
