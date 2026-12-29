@@ -1,6 +1,6 @@
-<h1 align="center">Hey <img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif)" height="30px" width="30px"> I'm Athstar</h1>
+<h1 align="center">Hey, I'm Athstar</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif)" alt="Banner" width="100%" />
 
 ## 📌 About Me
 <em>Hi there, I'm Atharva 👋
