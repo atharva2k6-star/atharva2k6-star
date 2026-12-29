@@ -1,6 +1,8 @@
 <h1 align="center">Hey, I'm Athstar</h1>
+<p align="center">
+  <img src="./banner.gif" alt="Profile Banner" width="100%" />
+</p>
 
-<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://user-images.githubusercontent.com/74038190/219923823-bf1ce878-c6b8-4faa-be07-93e6b1006521.gif)" alt="Banner" width="100%" />
 
 ## 📌 About Me
 <em>Hi there, I'm Atharva 👋
